@@ -23,8 +23,8 @@
     "mitt-vue": "^2.1.4",
     "pinia": "^4.1.0",
     "vue": "^3.5.46",
-    "vue-i18n": "^11.4.23",
-    "vue-router": "^5.5.1",
+    "vue-i18n": "^11.4.24",
+    "vue-router": "^5.5.3",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
@@ -36,16 +36,16 @@
     "@vitest/eslint-plugin": "^1.6.28",
     "@vue/eslint-config-prettier": "^10.2.0",
     "@vue/test-utils": "^2.6.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-playwright": "^2.12.2",
     "eslint-plugin-vue": "~10.12.1",
     "globals": "^17.14.0",
-    "jsdom": "^31.0.0",
+    "jsdom": "^31.0.1",
     "prettier": "3.10.1",
     "sass": "^1.108.2",
     "unplugin-icons": "^24.0.0",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-vue-devtools": "^8.2.1",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
